@@ -1,0 +1,31 @@
+MobiPC — Board aur 3D Science Lab Update
+26 December 2026
+
+KYA UPDATE HUA
+
+1. Board par khali jagah par ek tap/click karne se text, image ya shape ki selection aur uske handles hat jaate hain. Kisi item par click karne se use select karke edit kar sakte hain.
+2. Board ke “＋ 3D Lab” se alag, interactive WebGL 3D classroom khulta hai. Ismein teen alag rooms hain: Workbench, Materials & mixing, aur Heating room. Har room ka apna table/station aur room ke objects hain. Drag se object move karein, khali scene par drag se orbit, aur touch pinch/wheel se zoom karein.
+3. Catalog mein 40+ searchable classroom/lab objects, preview aur material/color controls hain—jar, pan, beaker, test tube, flask, funnel, crucible, iron ingot, stone, sand, soil, clay, plastic, fuel, safety items aur anya tools shamil hain.
+4. Material mixer se do components ka visual 50/50 blend bana kar selected sample par apply kar sakte hain. Gravity, bounce, mass, pause/reset aur delete controls bhi hain.
+5. Heating room mein sample ko glowing hotplate par rakhkar virtual temperature badhti dekhein. Iron jaise materials ke liye approximate melt point aur plastic/fuel jaise samples ke liye visual ignition/burning/charcoal state dikhte hain. Object ka rang badalne ka picker bhi hai.
+6. Lab kholne par board pichhe hi rehta hai; “Back to board” se wapas aayen. Approved board session mein lab state share hoti hai; room interactions par controlling device owner aur doosre participant read-only viewer hote hain.
+7. Board shape picker mein 70 useful math/science shapes hain. Board ka “Open file” imported file ko board ke andar preview karta hai; supported file formats browser par nirbhar hain.
+8. Voice wake aur command timing ka pichhla update is package mein bana hua hai: supported HTTPS browser mein “Hey AI” ke baad command rukne par ~2.5 second ke aas-paas auto-run ho sakta hai; mic active rehta hai jab tak Stop mic na dabayen. Browser speech support/permissions par nirbhar hai.
+9. Controller request ke waqt peer board tab ko foreground mein lane ki best-effort koshish hoti hai aur board wapas aane par open rehta hai. Browser/OS doosre tab ko force foreground karne se rok sakte hain; zarurat par MobiPC tab manually kholen.
+
+SEEMAAYEN AUR SAFETY
+
+- 3D scene WebGL meshes render karta hai, par yeh lightweight classroom demonstration hai; gravity, collision, gas/liquid movement, heat transfer, phase change, mixing aur ignition ke models simplified approximations hain. Yeh scientific-grade engine, real measurement, reaction solver ya molecular dynamics nahi hai.
+- Heat/fire ke effects sirf screen par virtual hain. Real fire, hotplate, chemicals, fuel ya materials par experiment karne, safety decision ya procedure ke liye ise istemal na karein. Adults/teacher ki dekh-rekh zaroori hai.
+- Live wake-word, remote tab foregrounding, approved multi-device sync, Android hardware aur real cross-device control is local package test mein cover nahi hue. Browser aur OS ki restrictions lagu hain.
+- Is update mein Android APK rebuild nahi hua. `app-download/MobiPC-debug.apk` purana ho sakta hai. Android app ke liye source se alag rebuild aur device test zaroori hai.
+- Website update karne ke liye updated ZIP ke web files apni GitHub Pages repository ke root mein deploy karein; yeh ZIP apne aap website publish nahi karta. Deploy ke baad website refresh karke verify karein.
+- Supabase policies, signaling authorization aur application security ka alag audit nahi hua.
+
+LOCAL QA
+
+- Inline JavaScript ka `node --check` pass hua.
+- Chromium mein mobile 390×844 aur desktop 1280×800 par teenon rooms dekhe; WebGL scene render hua, JavaScript page errors nahi aaye aur document-level horizontal overflow nahi mila.
+- Blank board click ke baad text selection tools/handles hide hone ka test pass hua.
+- Virtual iron heater ~19 sec mein “Molten (approx.)” tak pahuncha; virtual plastic ignition on karne par “Burning (visual)” readout aaya.
+- Sand + soil blend, lab se board par return aur mobile/desktop layout test hue. Live browser voice, APK, real device aur remote multi-user network test nahi hue.

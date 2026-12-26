@@ -1,0 +1,19 @@
+MobiPC — Board, Google Images aur voice ka PARTIAL update
+==========================================================
+Ye 26 December 2026 wali di hui ZIP par agla update hai. Saare purane ya naye maange gaye features complete nahi hain. Production-ready mat samjhein.
+
+KYA NAYA HAI
+1. Board > Open file / Open folder: file preview ab board ke andar khulta hai. Back to board se board par laut sakte hain. PDF, image, supported video/audio aur text preview browser support par nirbhar hai; baaki formats ka original save karke suitable app mein kholen.
+2. File preview mein alag local annotation tools hain. Ye board ke shared drawing tools nahi hain. Marks temporary hain, original file mein save nahi hote aur doosre device par share nahi hote. Close/switch par loss warning milti hai.
+3. Image preview mein Add image to board dabane par confirmation ke baad compressed copy shared board par add karne ka option hai. File preview marks saath nahi jayenge. Board sync ke liye approved connection chahiye.
+4. Image search ab Wikimedia ke bajay Google Images ko naye tab mein kholta hai. Saare Google results board panel ke andar load nahi hote: image save karke Import picture karein ya direct HTTPS image URL paste karein. Host/CORS/rights ki wajah se kuch images ya export kaam nahi karenge. Google results/website is ZIP mein controlled ya guaranteed nahi hain.
+5. Board voice mein review default on: pehchani gayi baat par mic rukta hai; text check/edit karke Run karein. Stop voice ya 'stop listening' se mic band karein. Red/blue/green/black pen, zoom in/out, next/previous page ke kuch Hindi/Hinglish/English variants bhi hain. Speech language aur browser recognition par depend karta hai. Review off karne par recognized text/commands turant board badal sakte hain.
+
+TEST AUR LIMITATIONS
+- Local Chromium harness (1366x768 aur 390x844) par text preview, file annotation draw/undo, board par wapas jana, image add flow, Google search URL, typed/simulated voice review, stop command, red pen check kiye. Alag local harness par sample WebM metadata aur PDF iframe check kiya. Live Google results, PDF actual rendering, mic/speech recognition, Android/Windows devices, remote control, real session aur Supabase end-to-end test nahi hue.
+- Files/PDF/video board ke actual shared canvas items nahi bante; ye board ke andar local preview hain. Sirf image ke liye compressed shared-board copy ka option hai. File annotations temporary aur local hain.
+- Google search results ki thumbnails board ke andar dikhane ke liye alag configured image-search service aur proper integration chahiye; is ZIP mein ye nahi hai.
+- Wake phrase, continuous background listening, voice themes, command history, precision cursor aur user ki puri requested feature list is update mein complete nahi hai. Existing voice features pehle se limited hain.
+- Koi Supabase administrative access nahi liya gaya aur database/policies/security review ya changes nahi kiye. Publishable client key administrative access nahi hoti. Sensitive data ya untrusted users ke saath istemal se pehle developer se RLS, signaling aur agent authorization ki review karayen.
+- app-download ka APK purana hai. Naye changes ke liye Android source se APK rebuild aur real device par test karna hoga. Website files deploy karne ke liye purane START-HERE-HINDI.txt aur README-GitHub-Pages.txt dekhein.
+- Purane 00-READ-ME-UPDATE-HINDI.txt mein pichhle partial update ki jaankari hai; file aur image search ke baare mein ye naya document prathmik hai.

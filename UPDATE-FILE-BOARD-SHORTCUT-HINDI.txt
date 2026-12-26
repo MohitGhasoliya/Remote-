@@ -1,0 +1,9 @@
+MobiPC: फाइल, बोर्ड और वेबसाइट शॉर्टकट अपडेट
+
+1. Download → Shortcut → Install / Create shortcut दबाएँ। समर्थित browser में install की पुष्टि आएगी। अगर नहीं आए तो Chrome/Edge menu → Cast, save and share / More tools → Create shortcut या Install का उपयोग करें। वेबसाइट बिना आपकी अनुमति खुद desktop पर icon नहीं बना सकती। अब .url फाइल डाउनलोड नहीं होती। Android Chrome: menu → Add to Home screen; iPhone Safari: Share → Add to Home Screen।
+2. Shared Board में Open file और Open folder हैं। फाइल व्यूअर स्थानीय है और दूसरे डिवाइस पर फाइल या उसके निशान नहीं भेजता। Folder चुनने पर उसके files side panel में मिलेंगे। चयनित फोल्डर ब्राउज़र के माध्यम से ही उपलब्ध होता है; पूरा कंप्यूटर अपने आप उपलब्ध नहीं होता।
+3. PDF, browser-supported image/video/audio, text और HTML दिखते हैं। HTML सुरक्षा के लिए sandbox में है: दूसरे local files के links/scripts/assets और कुछ features काम न करें। Unsupported formats/codec को Save original से उचित app में खोलें; सभी प्रकार के files browser में खोलना संभव नहीं है।
+4. Fit से फाइल स्क्रीन में; +/− से zoom, scrollbars/wheel से बाकी हिस्सा देखें; Pan on करके drag करें। Board select से pen, highlighter, eraser, text व shapes का उपयोग करें। Board off करने पर PDF, video आदि से फिर interaction होगा। Undo mark/Clear marks उपलब्ध हैं। ये निशान अस्थायी हैं, फाइल या shared board पर save/sync नहीं होते। फाइल बदलने या बंद करने पर मिट जाते हैं।
+5. मुख्य shared board में zoom और pan मौजूद हैं; background adjust करने के लिए Board background → Adjust background image चुनें।
+6. Browser page बहुत छोटा दिखाई दे तो Chrome/Edge में Ctrl+0 से browser zoom 100% करें (यह file zoom से अलग है)।
+7. GitHub Pages repository के root में ZIP की सारी फाइलें रखें और push करें। manifest.webmanifest, sw.js, icon-192.png तथा icon-512.png भी आवश्यक हैं। Browser की installability/version/platform के अनुसार prompt अलग हो सकता है। पुराना Android APK अपने आप अपडेट नहीं होता; जरूरत हो तो source से दोबारा build करें।

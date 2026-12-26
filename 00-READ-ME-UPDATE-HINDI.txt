@@ -1,0 +1,21 @@
+MobiPC — board improvements (partial update)
+============================================
+Ye aapki original ZIP ke upar banaya hua PARTIAL UPDATE hai. Ise sabhi features complete ya production-ready na samjhein.
+
+KYA BADLA HAI
+1. Board items, page list aur appearance isi browser/device ki local storage mein save hote hain. Isi origin aur usi approved session ke board ko kholne par restore ho sakte hain. Browser data clear karne, private browsing, storage full hone, alag browser/device ya naye session ID par ye backup nahi mil sakta. Storage error status mein dikhaya jata hai. Badi images/captures browser quota bhar sakti hain. Regular export rakhein.
+2. Page number par click karke scrollable Pages panel se page choose karein.
+3. Shape/stroke group ko drag/resize/rotate karne ke baad Undo/Redo; text/image pointer movement par bhi Undo/Redo. Sabhi selection, text editing, toolbar actions, ya page changes undoable nahi hain. Multi-selection ke rotation handles ki har condition abhi solve/test nahi hui hai.
+4. PNG se current page download karein; PDF se browser print dialog khulega, jahan Save as PDF select karein. Background patterns export nahi hote; external images host ki CORS policy ki wajah se export fail ho sakta hai. Text rendering browser view se kuch alag ho sakti hai. Video/PDF original file export nahi hota.
+5. Selection toolbar ke delete aur action buttons ki visibility aur Pages drawer ka layout improve kiya. More controls mein search add kiya. File viewer annotation coordinate calculation mein ek correction kiya.
+6. Screenshot captures ko local storage mein save karne ka prayas; quota ki wajah se save fail ho sakta hai.
+
+TESTING AUR LIMITATIONS
+- Desktop (1366x768) aur mobile-size (390x844) headless Chromium par local board kholkar shape drag undo/redo, page list, PNG generation aur reload ke baad local persistence check kiya gaya. Test ne authenticated session aur real backend ki jagah local test harness use kiya. PDF print dialog, real PC/phone, Android APK, microphone, device permissions, live remote control aur two-device sync end-to-end verify nahi kiye gaye.
+- Notes abhi local hain; show/hide ke saath live notes, full two-way file transfer/approval, Gemini aur anya naye websites, 20 remote-control features, multi-selection rotation handles ka complete fix, naya main website design aur sab requested features is update mein complete nahi hain.
+- File viewer annotations temporary hain; local files doosre device par automatically transfer nahi hote.
+- Existing Supabase policies/signaling aur Windows agent authorization independently verify nahi hue. Sensitive data, untrusted users ya production par use mat karein jab tak developer access control aur session authorization ki review, hardening aur real-device test na kare. Browser screen share ke liye HTTPS aur user approval zaroori hai; kuch networks mein TURN server chahiye.
+- app-download/MobiPC-debug.apk original purana 0.2.0 build hai; is update ka naya APK nahi banaya gaya. Current Android source build instructions ANDROID-BUILD-README-HINDI.txt mein hain. Rebuild karke device par test karein.
+
+CHALANE KE LIYE
+Original project ke START-HERE-HINDI.txt aur README-GitHub-Pages.txt dekhein. Website files ko apne HTTPS host/GitHub Pages par deploy karein. Project ka existing Supabase configuration badla nahi hai; koi Supabase access nahi liya gaya.

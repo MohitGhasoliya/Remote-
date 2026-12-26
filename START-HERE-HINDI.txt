@@ -1,0 +1,91 @@
+MobiPC Connect — Android test APK और वेबसाइट | पहले पढ़ें
+==========================================================
+इस फ़ोल्डर में Android 13+ का debug/test APK, उसका source, Windows agent और वेबसाइट है।
+APK: app-download/MobiPC-debug.apk
+इस अपडेट का Android source version 0.4.1 है। साथ दिया गया APK मूल archive का 0.2.0
+debug build है; इस वातावरण में नया APK rebuild नहीं किया गया। Android Back, background sharing,
+screen-capture rotation handling, screenshot save और Instagram voice-open allow-list के लिए source से
+नया APK बनाना जरूरी है।
+APK debug key से signed है; यह Play Store release या Google/Play Protect verified app नहीं।
+Play Protect warning, installation या Android Restricted settings का न आना सुनिश्चित
+नहीं किया जा सकता। Android की सुरक्षा/प्रबंधन नीति को bypass न करें।
+
+महत्वपूर्ण: APK वेबसाइट को bundle नहीं करता। यह हमेशा
+https://mohitghasoliya.github.io/Remote-/ खोलता है। ZIP की सामग्री (index.html,
+vendor/, app-download/, android/, .github/ और अन्य फ़ाइलें) अपनी Remote- GitHub
+Pages repository के ROOT में डालें और deploy पूरा होने दें। अन्यथा ऐप पुरानी वेबसाइट
+खोलेगा। app-download/MobiPC-debug.apk को उसी नाम और जगह पर रखें ताकि वेबसाइट का
+Android download बटन काम करे। यह पैकेज स्वयं वेबसाइट deploy नहीं करता।
+
+फोन पर install और जाँच
+1. केवल इस भरोसेमंद source से बने APK को test फोन पर खोलें। Android 13 या नया चाहिए;
+   Android System WebView अपडेट रखें। यदि पहले से अलग signing key वाला MobiPC है तो
+   update/install fail हो सकता है। पहले उसका data backup लें; जरूरत होने पर पुराना ऐप
+   uninstall करें (उसका स्थानीय data मिट सकता है)। Android के prompts पढ़ें।
+2. वेबसाइट/ऐप पर sign in करें और फोन तथा दूसरे device को अलग register करें। QR के लिए
+   Scan दबाएँ और Camera का अनुरोध आने पर अनुमति दें। मना कर दिया हो तो Settings → Apps
+   → MobiPC Android → Permissions → Camera में अनुमति बदलें और फिर कोशिश करें।
+3. स्क्रीन साझा करने के लिए Start hosting/Share दबाएँ, notification permission दें और
+   Android के screen capture prompt में पूरी screen चुनें। पहचान वाले device की request
+   स्वीकार करें। Back दबाने पर Stay, Keep in background या Stop & exit का विकल्प आता है।
+   Background चुनने पर visible foreground-sharing notification बनी रहनी चाहिए; capture के लिए
+   Android का system confirmation आवश्यक है। Battery/system policy या Force stop फिर भी रोक सकती है।
+   STOP notification से sharing बंद करें। Remote viewer का screenshot icon अभी दिख रही frame को
+   in-app panel में खोलता है; arrow या Android Back panel बंद करता है। Save पर confirmation के बाद
+   Android में Pictures/MobiPC में PNG सहेजता है।
+4. फोन control के लिए ऐप में Control → Accessibility खोलें और MobiPC service खुद चालू
+   करें। अगर Android Restricted settings दिखाए तो App info के तीन-बिंदु मेनू में Allow
+   restricted settings विकल्प उपलब्ध हो तो केवल इस भरोसेमंद ऐप के लिए चुनें; फिर वापस
+   Accessibility में service चालू करें। नाम/device के अनुसार अलग हो सकते हैं। किसी
+   administrator या parental policy को bypass न करें। हर approved session में फोन पर
+   अलग Allow control confirmation आवश्यक है। काम के बाद accessibility बंद करें।
+5. PC को फोन से control करने के लिए Windows PC पर शामिल agent चलाएँ, उसी PC पर token
+   जोड़ें और PC पर हर session में control की अनुमति दें। Token या token फ़ाइल कभी share
+   या GitHub पर upload न करें। Viewer में More से Android के Back, Home, Recent apps और
+   Notifications shortcuts मिलते हैं; PC वाले shortcuts Windows के लिए हैं।
+   Remote target पहचान में आए तो Voice target अपने-आप Windows या Android पर set होता है;
+   जरूरत हो तो Voice panel में उसे बदलें।
+6. Host screen quality में 720p (default, धीमे network के लिए) या 1080p चुनें। यह अधिकतम
+   target है; वास्तविक sharpness और smoothness device, network और shared screen पर निर्भर
+   है। Android capture अधिकतम 12 fps के आसपास भेजता है; lag-free या हमेशा 1080p की गारंटी नहीं।
+7. Voice में Speak दबाएँ। Global voice की default language English है; Windows PC पर browser
+   पहले active होना चाहिए। “open YouTube/Instagram/Google/Maps”, “open new tab” और
+   “search [topic]” आज़माएँ। “open [unknown topic]” Google के top result तक जाने की कोशिश
+   करता है; “open [topic] image” Google Images के results खोलता है—पहली image manually tap
+   करें। Android target पर supported sites के लिए फोन पर हर बार confirmation दिखेगी; link
+   installed app या default browser में खुल सकता है। Arbitrary apps/links और Android keyboard
+   typing समर्थित नहीं हैं। आपकी आवाज़ speech provider तक जा सकती है; भाषा/service उपलब्ध न
+   हो तो typed commands इस्तेमाल करें। हर phrase की पहचान की गारंटी नहीं है।
+8. Shared board खोलने के लिए viewer में More → Open shared board चुनें। Board voice की default
+   language हिन्दी है; Hinglish और English भी चुन सकते हैं। “heading lagao” बोलकर अगला वाक्य
+   शीर्षक बनाएं; “isme likho …” नोट जोड़ता है; “upar liskho …” ऊपर की ओर जोड़ता है। “suno sab”
+   और “all student” जैसे attention cues बोर्ड पर text नहीं लिखते। Hand / pan में खाली जगह
+   खींचें, दो उंगलियों से zoom करें; zoom buttons भी उपलब्ध हैं। Board mobile layout में
+   horizontally scroll होने वाले tools और बड़े touch targets देता है। Undo/Redo हाल के अपने
+   add/delete actions के लिए हैं; text edit/move/resize और Clear undo नहीं होते, Clear history
+   मिटा देता है। Board 2,000 items तक रखता है (storage/network सीमाओं के कारण unlimited नहीं)।
+   Image icon पर search करें—results इसी panel में आते हैं। किसी result को चुनकर preview देखें; Open on
+   board image को board पर रखता है और Cancel वापस ले जाता है। Results Wikimedia Commons से हैं;
+   source/license जाँचें। Direct HTTPS image link भी paste कर सकते हैं। Image link के रूप में share
+   होती है, file upload नहीं; दोनों devices URL load करते हैं। केवल उपयोग की अनुमति वाली images चुनें।
+   वेबसाइट के ऊपर theme बटन से light/dark बदलें।
+
+
+सुरक्षा और सीमाएँ
+- यह debug prototype है, production-ready नहीं। असली फोन, QR कैमरा, microphone,
+  accessibility, Windows agent, Supabase, अलग networks और end-to-end sharing/control का
+  यहाँ परीक्षण नहीं हुआ। इस्तेमाल से पहले test devices पर जाँच और स्वतंत्र सुरक्षा
+  audit करें; खासकर Supabase RLS, realtime signaling और Windows agent authorization।
+- Android capture JPEG/canvas आधारित है: अधिकतम लगभग 12 fps और चुने हुए 720p/1080p target तक;
+  फ़ोन, encoding और नेटवर्क के अनुसार कम हो सकता है। बिना lag/जिटर या हर समय sharp
+  image की गारंटी नहीं। Android remote text/keyboard, arbitrary app launch और multi-touch
+  control नहीं हैं; basic touch, swipe, Back/Home/Recents/Notifications और confirmed
+  supported website open उपलब्ध हैं।
+  DRM/secure screens खाली हो सकती हैं; rotation पर sharing रोककर फिर शुरू करना पड़ सकता है।
+- कुछ networks को अलग सुरक्षित TURN server चाहिए; इसमें शामिल नहीं है। साधारण मोबाइल
+  browser screen hosting न दे तो Android app का इस्तेमाल करें; संदेश को छिपाने से browser
+  की सीमा नहीं बदलती। सिर्फ सहमति वाले devices का इस्तेमाल करें; OTP, passwords, बैंकिंग
+  या निजी screen साझा न करें।
+- Debug builds production signing नहीं हैं। Release के लिए अपनी सुरक्षित signing key,
+  release build, Play Console review और आवश्यक policy disclosures चाहिए; approval या
+  warning-free install की गारंटी कोई build दे नहीं सकता। Private signing keys साझा न करें।

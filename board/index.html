@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Opening MobiPC board</title></head>
+<body><p>Opening the shared board…</p><script>
+const base = location.pathname.replace(/board\/?$/, '');
+const params = new URLSearchParams(location.search);
+params.set('board', '1');
+location.replace(base + '?' + params.toString());
+</script></body></html>

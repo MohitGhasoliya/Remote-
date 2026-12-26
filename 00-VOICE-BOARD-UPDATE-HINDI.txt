@@ -1,0 +1,16 @@
+MobiPC Voice + Board update — 26 Dec 2026
+
+Voice
+- Supported HTTPS browsers mein “Keep listening for Hey AI” default on hai. Start voice ek baar dabane ke baad mic chalta rahega; band karne ke liye Stop mic dabayein.
+- “Hey AI” ke baad command boliye. Agar lagbhag 2.5 seconds tak naya command text nahi aata, to command auto-run hota hai. Wake phrase dobara bolkar agla command dein.
+- Browser speech recognition ko microphone permission chahiye; browser speech provider ko audio mil sakta hai. Android wrapper mein wake-word mode supported nahi hai, wahan one-shot voice istemal karein.
+
+Board
+- Open shared board ab Continue board / New blank page ke buttons dikhata hai. Naya page purane pages ko delete nahi karta.
+- Pages drawer se Duplicate page current page ke text, drawing aur images ke saath copy bana sakta hai.
+- Mobile board mein primary tools pehle dikhte hain; baaki controls More se khulte hain. Footer controls ko chhote phone screens ke liye compact kiya gaya hai.
+- Board ka Open file usi board workspace ke andar file preview kholta hai. Back to board se whiteboard par wapas ja sakte hain; image ko zarurat par Add image to board kar sakte hain.
+
+Files
+- Web app source: index.html
+- Bundled debug APK purana test build hai; native Android app ke liye use karne se pehle android/ se rebuild karein. Android wrapper mein Hey AI live-wake abhi available nahi hai.

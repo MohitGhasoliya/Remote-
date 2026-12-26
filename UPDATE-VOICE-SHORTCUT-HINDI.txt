@@ -1,0 +1,6 @@
+MobiPC update: Windows downloads, shortcut, and voice
+
+1. Download panel में ZIP के साथ starter (.bat) और agent (.ps1) दोनों के अलग download बटन हैं। दोनों को एक ही folder में रखें और BAT चलाएँ। ZIP पहले की तरह उपलब्ध है। टोकन साझा न करें। Windows/browser सुरक्षा चेतावनी दे सकता है; फाइलें भरोसेमंद हों तभी चलाएँ।
+2. Download panel में Close के पास Shortcut बटन खोलें। Android Chrome में menu > Add to Home screen, iPhone Safari में Share > Add to Home Screen करें। Windows में .url डाउनलोड कर Desktop पर ले जाएँ। वेबसाइट खुद से home screen पर shortcut नहीं डाल सकती।
+3. Voice में Hindi/English language, Global/In-page विकल्प, quick command buttons और speech review है। बोली हुई command पहले जाँचकर Run दबाएँ; चाहें तो review बंद कर सकते हैं। Remote device का owner control की अनुमति दे और सही browser/app को focus करें। Voice सीमित commands पर चलता है, स्वतंत्र AI agent नहीं है और स्क्रीन की सामग्री नहीं पढ़ सकता। माइक्रोफोन/audio browser की speech service तक जा सकता है।
+4. GitHub Pages अपडेट करने के लिए इस ZIP की सामग्री repository root में रखें (index.html और agent-bundle दोनों सहित), commit/push करें। मौजूदा Android APK पुराना test build है; source बदलाव के लिए APK दोबारा बनाना होगा।

@@ -1,0 +1,20 @@
+MobiPC — File sharing aur 3D lab update
+
+KYA BADLA
+• Connected MobiPC session mein dono mein se kisi device ke file workspace ya board se kholi gayi chhoti PDF, PNG/JPEG/GIF/WebP image ya text file (adhiktam 512 KB) ka preview doosre device ko bhi bhejne ki koshish hoti hai. Doosra device receive karne par file workspace kholta hai. Status mein confirmation ya failure dikhega. File bhejne se file connected session ke doosre participant ke paas jati hai; sirf vishwasniya approved connection par use karein.
+• Ye sirf MobiPC ke andar kholi file ke liye hai. Doosre device ke kisi alag app mein khuli file ko website apne aap nahi dekh sakti. 512 KB se badi, unsupported, video, audio aur doosre formats automatic share nahi hote. Doosre device par temporary marks, page, zoom aur scroll independent hain; ye synchronized remote control nahi hai. PDF dekhna browser support par nirbhar hai.
+• Mobile board ka title chhupaya gaya hai; neeche Tools arrow se entry aur voice panel khol/band kar sakte hain. Live remote screen aane par mobile device details collapse hoti hain; arrow se wapas kholen.
+• 3D scene mein orbit direction aur incremental tilt badla; selected object par red X, green Y, blue Z arrow drag karke ek axis par move karein. Scene drag aur pinch zoom ab bhi uplabdh hain. Catalog item change karne par uska preview dikhega.
+• Mixing studio mein A/B aur unke parts set karein. Mix karne se studio mein naya sample banta hai, jise dobara A ya B ke saath mix kiya ja sakta hai. Test sample in heating room se sample ki copy heating room mein ban sakti hai; heater aur ignition wahan control karein. Air/gas bhi material list mein hai.
+
+ZAROORI SEEMA AUR SURAKSHA
+• Yeh existing lab ka sudhara hua lightweight demo hai, complete naya physics/chemistry engine nahi. Textures photorealistic nahi hain; collision approximations hain aur saare objects ke exact shape-specific colliders nahi hain. Mixer ke rang aur properties visual approximations hain, scientific reaction prediction nahi. Koi real chemical equation, gas reaction ya accurate measurement nahi hota. Fire sirf screen par animation hai. Isse real chemical/fire experiments, instructions ya safety decisions ke liye use na karein.
+• File panel share file contents karta hai, live screen ya file annotations nahi. Network, Supabase service/policies, browser aur permissions par nirbhar hai. Transfer interrupted ho to file dobara kholen. Bade files ke liye kisi approved external transfer ka upyog karein.
+• app-download/MobiPC-debug.apk purana hai; is update se APK rebuild nahi hua. Web files deploy karke refresh karein; Android APK ko naye source se separately rebuild karke device par test karein. Yeh ZIP publish nahi karta.
+• Purane README mein file workspace ko local-only kaha ho to is update ki sharing jankari pramukh hai. File marks ab bhi sirf local hain.
+
+KI GAYI LOCAL JAANCH
+• Inline JavaScript syntax check.
+• Chromium desktop 1280×800 aur mobile 390×844: WebGL scene, amount-based chaining, lab state restore, responsive width aur footer toggle.
+• Browser simulation mein do local clients ke beech text file send/receive aur mobile board ke andar preview; ek X-axis drag test.
+• Asli Supabase network, real two-device sessions, APK, camera, voice, fire/heating physics aur cross-device full control ka test nahi hua.

@@ -1,0 +1,51 @@
+MobiPC — 3D Lab / Board / Voice update
+=====================================
+
+Is ZIP mein website ka source update kiya gaya hai. Yeh apne aap publish nahi hoti.
+Remote- GitHub Pages repository ke ROOT mein is ZIP ki files deploy karein; deploy
+poora hone ke baad phone aur PC par HTTPS website ko reload karein.
+
+Kya badla:
+- Mobile lab mein basic controls pehle dikhte hain. Baaki controls ke liye
+  “More controls”, aur object preview/mixer ke liye “Object details & mixer” dabayen.
+- Lab kholne wala device control karta hai. Doosre approved device par “Take
+  control” dabane se control us device ko milta hai. Dono devices control LE
+  sakte hain, lekin ek waqt mein sirf ek controller hota hai; simultaneous
+  editing/automatic conflict resolution nahi hai. Ek hi waqt par dono control
+  na lein. Network disconnect par pehle reconnect karein.
+- Screen par object ko upar drag karne se camera angle ke hisab se object ki
+  projected position upar jaati hai. Static sample/fixture ko bhi drag kar sakte
+  hain. Collision ka simple approximation static objects ke liye bhi badhaya hai.
+- Board voice mein “Review speech” default off hai. Ise on karne par har phrase
+  par mic rukega taaki aap review karke Run kar saken. Continuous dictation ke
+  liye Review off rakhein. Kuch repeated phrases/overlapping recognition ko
+  hatane ki koshish hoti hai; zaroori repetition bhi kabhi hat sakti hai.
+- Android native voice bridge mein one-shot result/no-speech ke baad board
+  dictation aur Hey AI wake listening ko phir shuru karne ka website logic hai.
+  Supported speech service, microphone permission, network aur compatible app
+  bridge zaroori hain; har Android phone/recognizer par continuous sunna guarantee
+  nahi. Microphone ka istemal Stop se band karein.
+
+Zaroori seemayen:
+- Lab ek simplified visual classroom MODEL hai, poora real-world chemical
+  reaction simulator nahi. Isme sabhi chemicals, reactions, real materials,
+  accurate collision ya safety models nahi hain. Mixing, heat aur fire sirf
+  demonstrations hain; real experiments ya safety decisions ke liye na use karein.
+- Browser/Android kisi background tab/app ya microphone ko suspend kar sakta
+  hai. Doosre device ka tab force se foreground/open karna guaranteed nahi hai.
+  Zarurat par us device par MobiPC website ya app kholkar approved session join
+  karein. Force-stop/system battery policies ko bypass nahi kiya gaya hai.
+- app-download/MobiPC-debug.apk PURANA hai; is update ke liye rebuild/test nahi
+  hua. Android project source aur GitHub Actions workflow shamil hain; naya APK
+  banane aur real devices par test karne ke baad hi naye APK ka daawa karein.
+  APK website load karta hai; website deploy hona zaroori hai. Purane APK mein
+  native bridge ka vyavahar alag ho sakta hai.
+- Supabase authentication/RLS aur live network ka security audit nahi hua.
+
+Test ki sthiti:
+- Chromium local test: 390x844 aur 1280x800 layout, WebGL, upward object drag,
+  mobile controls, repeat removal: pass. Do independent browser pages par mocked
+  channel se lab open, control handoff aur added object sync: pass.
+- Mock Android bridge se repeated board recognition aur Hey AI command handling:
+  pass. Asli microphone, Supabase realtime sessions, hardware Android APK,
+  background behavior aur live chemical accuracy test NAHI huye.
